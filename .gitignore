@@ -1,0 +1,6 @@
+node_modules
+.DS_Store
+.gemini
+implementation_plan.md
+task.md
+walkthrough.md
