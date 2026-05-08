@@ -2,7 +2,7 @@
   "name": "formulaire-premium-modernetic",
   "version": "1.0.0",
   "description": "Formulaire d'inscription premium pour Modernetic",
-  "main": "Exemplaire.html",
+  "main": "index.html",
   "scripts": {
     "start": "npx serve .",
     "dev": "npx serve ."
